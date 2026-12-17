@@ -1,4 +1,4 @@
-{
+﻿{
   "expo": {
     "name": "english-study-app",
     "slug": "english-study-app",
@@ -21,7 +21,9 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
     },
     "plugins": [
       "expo-router",
@@ -29,7 +31,8 @@
       "./plugins/withShortCxxStaging.js"
     ],
     "experiments": {
-      "typedRoutes": true
+      "typedRoutes": true,
+      "baseUrl": "/english-study-app"
     }
   }
 }
